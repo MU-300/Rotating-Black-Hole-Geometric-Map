@@ -8,7 +8,7 @@
 
 ### 1. Axiom of Dimensionlessness & Metric-Free Formulation (無次元性および計量排除の公理)
 All algebraic operations in this framework—specifically cyclic frame-rate rotation ($C_n$) and orthogonal projection ($P_1 + P_2 = 1, \; P_1 P_2 = 0$)—are strictly defined over **dimensionless, metric-free algebraic structures**. This architecture does not incorporate external physical units (e.g., SI units such as meters, seconds, kilograms, or joules), continuous spacetime metrics, or empirical dimensional constants.
-本体系におけるすべての代数的演算――すなわち基本フレームレート $C_n$ における離散回転および直交射影（$P_1 + P_2 = 1, \; P_1 P_2 = 0$）――は、**物理単位や連続時空の計量を一切排除した純粋な無次元構造**の上で厳密に定義される。メートル、秒、キログラム、ジュールなどの外部計量単位や経験的な次元付き物理定数は本公理系に含まれない。
+本体系におけるすべての代数的演算――すなわち基本フレームレート $C_n$ における離散回転および直交射影（ $P_1 + P_2 = 1, \; P_1 P_2 = 0$ ）――は、**物理単位や連続時空の計量を一切排除した純粋な無次元構造**の上で厳密に定義される。メートル、秒、キログラム、ジュールなどの外部計量単位や経験的な次元付き物理定数は本公理系に含まれない。
 
 ### 2. Post-Hoc Nature of Physical Scales (物理的スケールの事後性)
 Dimensional quantities (length, time, mass, energy) are neither axioms nor derived outputs of this model. Rather, physical scales are *post-hoc* interpretive labels assigned only when an external observer introduces a reference yardstick. Consequently, quantitative fitting to dimensional experimental values is explicitly **out of scope**.
