@@ -12,7 +12,7 @@ All algebraic operations in this framework—specifically cyclic frame-rate rota
 
 ### 2. Post-Hoc Nature of Physical Scales (物理的スケールの事後性)
 Dimensional quantities (length, time, mass, energy) are neither axioms nor derived outputs of this model. Rather, physical scales are *post-hoc* interpretive labels assigned only when an external observer introduces a reference yardstick. Consequently, quantitative fitting to dimensional experimental values is explicitly **out of scope**.
-長さ・時間・質量・エネルギーなどの次元を持つ物理量は、本モデルの公理でも導出対象でもない。物理的スケールとは、観測者が外部の参照基準（ものさし）を導入した際に事後的に貼り付けられる解釈ラベルにすぎない。したがって、次元付き実験値への定量的フィッティングは本体系の**適用範囲外（Out of Scope）**とする。
+長さ・時間・質量・エネルギーなどの次元を持つ物理量は、本モデルの公理でも導出対象でもない。物理的スケールとは、観測者が外部の参照基準（ものさし）を導入した際に事後的に貼り付けられる解釈ラベルにすぎない。したがって、次元付き実験値への定量的フィッティングは本体系の **適用範囲外（Out of Scope）** とする。
 
 ### 3. Criteria for Structural & Topological Evaluation (構造的・トポロジカルな検証基準)
 The validity of this framework is evaluated solely by its discrete algebraic consistency and structural invariants across scales:
@@ -41,7 +41,7 @@ A discrete geometric map of rotating (Kerr) black holes, modeling the ring singu
 > Here, the ring singularity acts as an absolute algebraic **zero-seat (principal-ideal anchor)**, the ergosphere drives $C_n$ frame-dragging, and Hawking radiation / cosmic filaments emerge as orthogonal $P_2$ exhaust and $S^3$ projections.
 
 > **日本語:**
-> 回転ブラックホール（カー・ブラックホール）を連続計量上の「無限大の特異点」として扱うのではなく、基本フレームレート $C_n$ と四元数回転（ $S^3$ ）および直交射影（ $P_1 + P_2 = 1,\; P_1 P_2 = 0$ ）による離散幾何学マップとして再定義する。特異点リングは絶対的な**ゼロ席（単項イデアルの固定アンカー）**として機能し、エルゴ球は $C_n$ 巡回フレームの引きずりを生み、ホーキング放射と銀河フィラメント網は直交射影の余剰排気（ $P_2$ ）および $S^3$ 立体射影として現れる。
+> 回転ブラックホール（カー・ブラックホール）を連続計量上の「無限大の特異点」として扱うのではなく、基本フレームレート $C_n$ と四元数回転（ $S^3$ ）および直交射影（ $P_1 + P_2 = 1,\; P_1 P_2 = 0$ ）による離散幾何学マップとして再定義する。特異点リングは絶対的な **ゼロ席（単項イデアルの固定アンカー）** として機能し、エルゴ球は $C_n$ 巡回フレームの引きずりを生み、ホーキング放射と銀河フィラメント網は直交射影の余剰排気（ $P_2$ ）および $S^3$ 立体射影として現れる。
 
 ---
 
@@ -67,7 +67,7 @@ In standard general relativity, the Kerr metric describes rotating spacetime via
 * **Why a Ring, Not a Point?** Under continuous 3D metrics, collapse leads to a zero-dimensional point of infinite density. In 4D quaternion space ($S^3$), rotational symmetry fixes an invariant great circle ($S^1$). This circle serves as the **Zero-Seat (ゼロ席)**: an algebraic origin where radial distance vanishes while cyclic angular order ($C_n$) remains intact.
 * **Principal Ideal Condensation:** Infalling matter is stripped of external gauge couplings via structural apoptosis and rounded into a single, maximally dense **principal ideal** anchored on this zero-seat.
 
-* **点ではなく「リング」である理由：** 4次元四元数空間（ $S^3$ ）において回転対称性を保つと、不変な大円（ $S^1$ ）が残ります。これが**ゼロ席（Zero-Seat）**であり、動径方向の計量がゼロに潰れても $C_n$ の巡回順序そのものは破壊されない絶対的な固定アンカーとして機能します。
+* **点ではなく「リング」である理由：** 4次元四元数空間（ $S^3$ ）において回転対称性を保つと、不変な大円（ $S^1$ ）が残ります。これが **ゼロ席（Zero-Seat）** であり、動径方向の計量がゼロに潰れても $C_n$ の巡回順序そのものは破壊されない絶対的な固定アンカーとして機能します。
 
 ### 2.2 Ergosphere & Horizon as Orthogonal Projection ($P_1 + P_2 = 1$)
 * **Frame-Dragging as Chiral Shift:** Outside the static limit, 3D conjugation ($q x q^{-1}$) transitions into left-isoclinic quaternion multiplication ($q_L \cdot x$), locking local $C_n$ frames to the black hole's spin.
@@ -79,7 +79,7 @@ In standard general relativity, the Kerr metric describes rotating spacetime via
 * **Nodes and Voids:** Supermassive black holes at galactic centers act as discrete anchor nodes (zero-seats) embedded in a closed $S^3$ hypersphere.
 * **Stereographic Mapping:** When the discrete polytope tiling of $S^3$ (such as the 24-cell / 600-cell cellular network) is stereographically projected onto 3D space, the Voronoi cells appear as vast cosmic voids, while the 1D edges connecting the anchor nodes manifest as **galactic filaments**.
 
-* **ノードとボイドの双対性：** 各銀河中心の巨大ブラックホールは、閉じた3次元球面 $S^3$ 上に配置された離散的なアンカーノード（ゼロ席）です。 $S^3$ 上の多胞体セル分割（正24胞体・正600胞体ネットワーク）を3次元空間へ立体射影すると、セルの内部が空隙（ボイド）となり、アンカー同士を結ぶ1次元の辺が**銀河フィラメント網**として立ち現れます。
+* **ノードとボイドの双対性：** 各銀河中心の巨大ブラックホールは、閉じた3次元球面 $S^3$ 上に配置された離散的なアンカーノード（ゼロ席）です。 $S^3$ 上の多胞体セル分割（正24胞体・正600胞体ネットワーク）を3次元空間へ立体射影すると、セルの内部が空隙（ボイド）となり、アンカー同士を結ぶ1次元の辺が **銀河フィラメント網** として立ち現れます。
 
 ---
 
